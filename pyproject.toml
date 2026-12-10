@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wild-numbers-kn"
+version = "1.0.0"
+description = "Universal b(n)+1 bound and DRAT-certified resolution of K_13, K_14 for wild numbers of complete graphs (arXiv:2610.22142)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "python-sat>=1.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

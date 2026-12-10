@@ -1,0 +1,59 @@
+{
+  "solver": "cadical195",
+  "workers_used": 18,
+  "cpu_count": 24,
+  "total_a13_cubes": 3326,
+  "certified_cubes": 3326,
+  "total_proof_steps": 3201948836,
+  "total_rat_steps": 0,
+  "solve_core_hours": 16.31,
+  "extract_core_hours": 3.48,
+  "drat_check_core_hours": 11.45,
+  "total_core_hours": 31.37,
+  "last_batch_cubes_run": 3274,
+  "last_batch_wall_sec": 6189.78,
+  "last_batch_core_sec": 111221.62,
+  "empirical_parallel_speedup": 17.97,
+  "estimated_full_wall_minutes_at_observed_speedup": 104.7,
+  "families": {
+    "k0_N": {
+      "total_cubes": 773,
+      "certified_cubes": 773,
+      "proof_steps": 708575348,
+      "rat_steps": 0,
+      "mean_solve_sec": 15.963,
+      "mean_drat_check_sec": 11.772,
+      "mean_total_core_sec": 31.294,
+      "max_total_core_sec": 179.693,
+      "solve_core_hours": 3.428,
+      "drat_check_core_hours": 2.528,
+      "total_core_hours": 6.72
+    },
+    "k1_Hw": {
+      "total_cubes": 1400,
+      "certified_cubes": 1400,
+      "proof_steps": 1172684577,
+      "rat_steps": 0,
+      "mean_solve_sec": 14.125,
+      "mean_drat_check_sec": 9.606,
+      "mean_total_core_sec": 27.106,
+      "max_total_core_sec": 130.177,
+      "solve_core_hours": 5.493,
+      "drat_check_core_hours": 3.736,
+      "total_core_hours": 10.541
+    },
+    "k1_Nw": {
+      "total_cubes": 1153,
+      "certified_cubes": 1153,
+      "proof_steps": 1320688911,
+      "rat_steps": 0,
+      "mean_solve_sec": 23.057,
+      "mean_drat_check_sec": 16.188,
+      "mean_total_core_sec": 44.042,
+      "max_total_core_sec": 182.338,
+      "solve_core_hours": 7.385,
+      "drat_check_core_hours": 5.185,
+      "total_core_hours": 14.106
+    }
+  }
+}
